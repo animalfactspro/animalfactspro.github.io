@@ -4,83 +4,197 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cat &amp; Dog Breed Comparisons — AnimalFactsPro</title>
-  <meta name="description" content="Side-by-side cat and dog breed comparisons: temperament, size, lifespan, grooming and exercise — so you can find the breed that fits your home.">
+  <meta name="description" content="Side-by-side cat and dog breed comparisons with photos: temperament, size, lifespan, grooming and exercise — so you can find the breed that fits your home.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <img src="logo.png" alt="AnimalFactsPro logo" class="logo">
-      <div>
-        <h1>Animal<span>FactsPro</span></h1>
-        <p class="tagline">Learn, Explore &amp; Understand the Animal World</p>
-      </div>
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="AnimalFactsPro logo" class="logo">
+        <span>
+          <h1>Animal<span>FactsPro</span></h1>
+          <span class="tagline">Learn, Explore &amp; Understand the Animal World</span>
+        </span>
+      </a>
       <nav class="topnav">
-        <a href="#cats">Cat Comparisons</a>
-        <a href="#dogs">Dog Comparisons</a>
+        <a href="#cats">Cat Breeds</a>
+        <a href="#dogs">Dog Breeds</a>
+        <a href="#how">How It Works</a>
+        <a class="cta" href="#cats">Compare Breeds</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="wrap">
-        <h2>Cat and dog breed comparisons, made simple.</h2>
-        <p>Thinking about a new pet, or just curious how two breeds really differ? Our side-by-side comparisons cover temperament, size, lifespan, grooming and exercise — so you can find the breed that fits your home and your life. And if you want to keep learning, you can <a href="https://animalfactspro.com/">explore the full collection of animal guides and pet resources on our main website</a>.</p>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Cat &amp; Dog Breed Comparisons</p>
+          <h2>Find the breed that fits your life.</h2>
+          <p class="lede">Thinking about a new pet, or just curious how two breeds really differ? Our side-by-side comparisons cover temperament, size, lifespan, grooming and exercise — with photos, tables and an honest verdict.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#cats">Compare cat breeds</a>
+            <a class="btn btn-ghost" href="#dogs">Compare dog breeds</a>
+          </div>
+          <p class="hero-note">Want to keep learning? You can <a href="https://animalfactspro.com/">explore the full collection of animal guides and pet resources on our main website</a>.</p>
+        </div>
+        <div>
+          <img class="hero-img" src="images/hero.jpg" alt="A cat and a dog sitting together">
+        </div>
       </div>
     </section>
 
-    <section class="cards" id="cats">
+    <section class="strip">
       <div class="wrap">
-        <h2>Cat Breed Comparisons</h2>
+        <ul>
+          <li>6 in-depth breed comparisons</li>
+          <li>Quick-look tables in every post</li>
+          <li>Honest verdicts, no fluff</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="cats">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Cat Breeds</p>
+          <h2>Cat breed comparisons</h2>
+          <p>Calm lap cats, chatty companions and gentle giants — see how they differ before you choose.</p>
+        </div>
         <div class="grid">
-          <article class="card">
-            <h3>Persian vs Maine Coon</h3>
-            <p>Two long-haired favourites: the calm, glamorous Persian and the gentle giant Maine Coon. Which one suits a quiet home?</p>
-            <a href="persian-vs-maine-coon.html">Compare the breeds &rarr;</a>
+          <article class="compare-card">
+            <div class="photo-split">
+              <img src="images/persian.jpg" alt="Persian cat">
+              <img src="images/maine-coon.jpg" alt="Maine Coon cat">
+              <span class="vs">VS</span>
+              <span class="breed-label left">Persian</span>
+              <span class="breed-label right">Maine Coon</span>
+            </div>
+            <div class="card-body">
+              <h3>Persian vs Maine Coon</h3>
+              <p>Two long-haired favourites: the calm, glamorous Persian and the gentle giant Maine Coon. Which one suits a quiet home?</p>
+              <a class="card-link" href="persian-vs-maine-coon.html">Compare the breeds &rarr;</a>
+            </div>
           </article>
-          <article class="card">
-            <h3>Siamese vs Bengal</h3>
-            <p>The chatty, people-loving Siamese against the athletic, wild-looking Bengal. Very different energy — very different cats.</p>
-            <a href="siamese-vs-bengal.html">Compare the breeds &rarr;</a>
+          <article class="compare-card">
+            <div class="photo-split">
+              <img src="images/siamese.jpg" alt="Siamese cat">
+              <img src="images/bengal.jpg" alt="Bengal cat">
+              <span class="vs">VS</span>
+              <span class="breed-label left">Siamese</span>
+              <span class="breed-label right">Bengal</span>
+            </div>
+            <div class="card-body">
+              <h3>Siamese vs Bengal</h3>
+              <p>The chatty, people-loving Siamese against the athletic, wild-looking Bengal. Very different energy — very different cats.</p>
+              <a class="card-link" href="siamese-vs-bengal.html">Compare the breeds &rarr;</a>
+            </div>
           </article>
-          <article class="card">
-            <h3>Ragdoll vs British Shorthair</h3>
-            <p>The floppy, cuddly Ragdoll or the calm, independent British Shorthair? A look at temperament, coat and daily care.</p>
-            <a href="ragdoll-vs-british-shorthair.html">Compare the breeds &rarr;</a>
+          <article class="compare-card">
+            <div class="photo-split">
+              <img src="images/ragdoll.jpg" alt="Ragdoll cat">
+              <img src="images/british-shorthair.jpg" alt="British Shorthair cat">
+              <span class="vs">VS</span>
+              <span class="breed-label left">Ragdoll</span>
+              <span class="breed-label right">British Shorthair</span>
+            </div>
+            <div class="card-body">
+              <h3>Ragdoll vs British Shorthair</h3>
+              <p>The floppy, cuddly Ragdoll or the calm, independent British Shorthair? Temperament, coat and daily care, compared.</p>
+              <a class="card-link" href="ragdoll-vs-british-shorthair.html">Compare the breeds &rarr;</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="cards" id="dogs">
+    <section class="section" id="dogs">
       <div class="wrap">
-        <h2>Dog Breed Comparisons</h2>
+        <div class="section-head">
+          <p class="kicker">Dog Breeds</p>
+          <h2>Dog breed comparisons</h2>
+          <p>Working dogs, family favourites and small characters — energy, training and loyalty, side by side.</p>
+        </div>
         <div class="grid">
-          <article class="card">
-            <h3>Siberian Husky vs German Shepherd</h3>
-            <p>Two smart, striking working breeds — but one is an independent escape artist and the other a loyal shadow. Energy, training and loyalty compared.</p>
-            <a href="husky-vs-german-shepherd.html">Compare the breeds &rarr;</a>
+          <article class="compare-card">
+            <div class="photo-split">
+              <img src="images/husky.jpg" alt="Siberian Husky dog">
+              <img src="images/german-shepherd.jpg" alt="German Shepherd dog">
+              <span class="vs">VS</span>
+              <span class="breed-label left">Husky</span>
+              <span class="breed-label right">German Shepherd</span>
+            </div>
+            <div class="card-body">
+              <h3>Siberian Husky vs German Shepherd</h3>
+              <p>Two smart, striking working breeds — but one is an independent escape artist and the other a loyal shadow.</p>
+              <a class="card-link" href="husky-vs-german-shepherd.html">Compare the breeds &rarr;</a>
+            </div>
           </article>
-          <article class="card">
-            <h3>Labrador vs Golden Retriever</h3>
-            <p>The two friendliest family dogs, side by side. Coat, exercise, temperament and health — and how the small differences matter.</p>
-            <a href="labrador-vs-golden-retriever.html">Compare the breeds &rarr;</a>
+          <article class="compare-card">
+            <div class="photo-split">
+              <img src="images/labrador.jpg" alt="Labrador Retriever dog">
+              <img src="images/golden-retriever.jpg" alt="Golden Retriever dog">
+              <span class="vs">VS</span>
+              <span class="breed-label left">Labrador</span>
+              <span class="breed-label right">Golden Retriever</span>
+            </div>
+            <div class="card-body">
+              <h3>Labrador vs Golden Retriever</h3>
+              <p>The two friendliest family dogs, side by side. Coat, exercise, temperament and health — and how the small differences matter.</p>
+              <a class="card-link" href="labrador-vs-golden-retriever.html">Compare the breeds &rarr;</a>
+            </div>
           </article>
-          <article class="card">
-            <h3>Beagle vs Dachshund</h3>
-            <p>The merry scent hound or the brave little long dog? Size, exercise, training and back care, compared honestly.</p>
-            <a href="beagle-vs-dachshund.html">Compare the breeds &rarr;</a>
+          <article class="compare-card">
+            <div class="photo-split">
+              <img src="images/beagle.jpg" alt="Beagle dog">
+              <img src="images/dachshund.jpg" alt="Dachshund dog">
+              <span class="vs">VS</span>
+              <span class="breed-label left">Beagle</span>
+              <span class="breed-label right">Dachshund</span>
+            </div>
+            <div class="card-body">
+              <h3>Beagle vs Dachshund</h3>
+              <p>The merry scent hound or the brave little long dog? Size, exercise, training and back care, compared honestly.</p>
+              <a class="card-link" href="beagle-vs-dachshund.html">Compare the breeds &rarr;</a>
+            </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How It Works</p>
+          <h2>How to use these comparisons</h2>
+          <p>Every comparison follows the same simple structure, so you can find your answer fast.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h3>See them side by side</h3>
+            <p>Photos of both breeds up front, so you can see the difference before you read a word.</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>Check the quick-look table</h3>
+            <p>Size, weight, lifespan, temperament, grooming and exercise — the facts that matter, in one table.</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>Read the honest verdict</h3>
+            <p>Each post ends with who the breed suits best — and who should probably pick the other one.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="about">
       <div class="wrap">
-        <h2>How to use these comparisons</h2>
-        <p>Every comparison starts with a quick-look table, then looks at each breed in turn — temperament, size, coat and grooming, exercise, health and lifespan — and finishes with an honest verdict on who each breed suits best. Figures are typical ranges; every individual pet is different, and a good breeder or rescue can tell you about the dog or cat in front of you.</p>
+        <h2>About AnimalFactsPro</h2>
+        <p>AnimalFactsPro is a small information site about animal facts, pet guides, species, behaviour, habitats and breeds — made for animal lovers, pet owners, students and curious readers. Figures in our comparisons are typical ranges; every individual pet is different, and a good breeder or rescue can tell you about the dog or cat in front of you.</p>
         <p>Want more? See our videos on <a href="https://www.youtube.com/@proanimalfacts">YouTube — @proanimalfacts</a>.</p>
       </div>
     </section>
@@ -88,9 +202,25 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><strong>AnimalFactsPro</strong> — Learn, Explore &amp; Understand the Animal World</p>
-      <p>animalfactspro.com</p>
-      <p class="copy">&copy; 2026 AnimalFactsPro</p>
+      <div class="foot-grid">
+        <div>
+          <h3>AnimalFactsPro</h3>
+          <p>Learn, Explore &amp; Understand the Animal World</p>
+          <p>animalfactspro.com</p>
+        </div>
+        <div>
+          <h3>Comparisons</h3>
+          <ul>
+            <li><a href="persian-vs-maine-coon.html">Persian vs Maine Coon</a></li>
+            <li><a href="siamese-vs-bengal.html">Siamese vs Bengal</a></li>
+            <li><a href="ragdoll-vs-british-shorthair.html">Ragdoll vs British Shorthair</a></li>
+            <li><a href="husky-vs-german-shepherd.html">Husky vs German Shepherd</a></li>
+            <li><a href="labrador-vs-golden-retriever.html">Labrador vs Golden Retriever</a></li>
+            <li><a href="beagle-vs-dachshund.html">Beagle vs Dachshund</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">Photos: Wikimedia Commons. &copy; 2026 AnimalFactsPro</p>
     </div>
   </footer>
 </body>

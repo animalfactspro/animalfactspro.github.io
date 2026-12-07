@@ -11,14 +11,18 @@
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <img src="logo.png" alt="AnimalFactsPro logo" class="logo">
-      <div>
-        <h1>Animal<span>FactsPro</span></h1>
-        <p class="tagline">Learn, Explore &amp; Understand the Animal World</p>
-      </div>
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="AnimalFactsPro logo" class="logo">
+        <span>
+          <h1>Animal<span>FactsPro</span></h1>
+          <span class="tagline">Learn, Explore &amp; Understand the Animal World</span>
+        </span>
+      </a>
       <nav class="topnav">
-        <a href="index.html#cats">Cat Comparisons</a>
-        <a href="index.html#dogs">Dog Comparisons</a>
+        <a href="index.html#cats">Cat Breeds</a>
+        <a href="index.html#dogs">Dog Breeds</a>
+        <a href="index.html#how">How It Works</a>
+        <a class="cta" href="index.html#cats">Compare Breeds</a>
       </nav>
     </div>
   </header>
@@ -28,6 +32,16 @@
     <article class="post">
       <h2>Ragdoll vs British Shorthair: The Floppy Lap Cat or the Calm Companion?</h2>
       <p class="standfirst">Both are calm, sturdy and wonderful with families — but one goes limp in your arms and the other prefers its own space. Here is the honest comparison.</p>
+
+    <div class="post-hero">
+      <div class="photo-split">
+        <img src="images/ragdoll.jpg" alt="Ragdoll cat">
+        <img src="images/british-shorthair.jpg" alt="British Shorthair cat">
+      </div>
+      <span class="vs">VS</span>
+      <span class="breed-label left">Ragdoll</span>
+      <span class="breed-label right">British Shorthair</span>
+    </div>
 
       <h3>Quick look</h3>
       <div class="table-wrap">
@@ -72,9 +86,25 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><strong>AnimalFactsPro</strong> — Learn, Explore &amp; Understand the Animal World</p>
-      <p>animalfactspro.com</p>
-      <p class="copy">&copy; 2026 AnimalFactsPro</p>
+      <div class="foot-grid">
+        <div>
+          <h3>AnimalFactsPro</h3>
+          <p>Learn, Explore &amp; Understand the Animal World</p>
+          <p>animalfactspro.com</p>
+        </div>
+        <div>
+          <h3>Comparisons</h3>
+          <ul>
+            <li><a href="persian-vs-maine-coon.html">Persian vs Maine Coon</a></li>
+            <li><a href="siamese-vs-bengal.html">Siamese vs Bengal</a></li>
+            <li><a href="ragdoll-vs-british-shorthair.html">Ragdoll vs British Shorthair</a></li>
+            <li><a href="husky-vs-german-shepherd.html">Husky vs German Shepherd</a></li>
+            <li><a href="labrador-vs-golden-retriever.html">Labrador vs Golden Retriever</a></li>
+            <li><a href="beagle-vs-dachshund.html">Beagle vs Dachshund</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">Photos: Wikimedia Commons. &copy; 2026 AnimalFactsPro</p>
     </div>
   </footer>
 </body>
