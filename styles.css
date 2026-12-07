@@ -1,0 +1,99 @@
+/* AnimalFactsPro — GitHub Pages breed comparison site */
+:root {
+  --navy: #16294d;
+  --blue: #1e6fd9;
+  --light-blue: #e8f1fc;
+  --ink: #1c2733;
+  --muted: #5a6b7d;
+  --line: #dbe4ee;
+  --bg: #ffffff;
+  --soft: #f4f8fc;
+  --accent-soft: #fff7e6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+a { color: var(--blue); }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--line); background: #fff; padding: 18px 0; }
+.header-inner { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.logo { width: 64px; height: 64px; }
+.site-header h1 { margin: 0; font-size: 30px; line-height: 1.1; color: var(--navy); }
+.site-header h1 span { color: var(--blue); }
+.tagline { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.topnav { margin-left: auto; display: flex; gap: 18px; }
+.topnav a { text-decoration: none; font-weight: 600; color: var(--navy); font-size: 15px; }
+.topnav a:hover { color: var(--blue); }
+
+/* Hero */
+.hero { background: var(--light-blue); padding: 52px 0; }
+.hero h2 { margin: 0 0 12px; font-size: 32px; line-height: 1.25; color: var(--navy); max-width: 680px; }
+.hero p { max-width: 720px; }
+
+/* Cards */
+.cards { padding: 44px 0 8px; }
+.cards h2 { color: var(--navy); font-size: 24px; margin: 0 0 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+.card h3 { margin: 0 0 8px; color: var(--navy); font-size: 18px; }
+.card p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+.card a { font-weight: 700; text-decoration: none; }
+.card a:hover { text-decoration: underline; }
+
+/* About */
+.about { background: var(--soft); padding: 44px 0; margin-top: 32px; }
+.about h2 { color: var(--navy); font-size: 24px; margin: 0 0 12px; }
+.about p { max-width: 760px; }
+
+/* Posts */
+.crumb { font-size: 14px; color: var(--muted); padding: 18px 0 0; }
+.crumb a { text-decoration: none; }
+.post { padding: 12px 0 8px; }
+.post h2 { color: var(--navy); font-size: 30px; line-height: 1.25; margin: 8px 0 6px; }
+.post .standfirst { font-size: 18px; color: var(--muted); max-width: 760px; margin: 0 0 24px; }
+.post h3 { color: var(--navy); font-size: 21px; margin: 32px 0 10px; }
+.post p { max-width: 760px; }
+.post ul { max-width: 760px; }
+.post li { margin-bottom: 5px; }
+
+/* Comparison table */
+.compare { width: 100%; border-collapse: collapse; margin: 8px 0 8px; font-size: 15px; }
+.compare th, .compare td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.compare thead th { background: var(--navy); color: #fff; }
+.compare tbody th { background: var(--soft); color: var(--navy); white-space: nowrap; }
+.table-wrap { overflow-x: auto; margin-bottom: 8px; }
+
+/* Verdict + tool callout */
+.verdict { background: var(--accent-soft); border: 1px solid #f0dcb0; border-radius: 12px; padding: 18px 20px; margin: 28px 0; max-width: 760px; }
+.verdict h3 { margin-top: 0; }
+.toolbox { background: var(--light-blue); border: 1px solid #bcd8f5; border-radius: 12px; padding: 18px 20px; margin: 28px 0; max-width: 760px; }
+.toolbox h3 { margin-top: 0; }
+.note { font-size: 14px; color: var(--muted); }
+
+/* Related posts */
+.related { border-top: 1px solid var(--line); margin-top: 36px; padding-top: 20px; }
+.related h3 { color: var(--navy); font-size: 19px; }
+.related ul { list-style: none; padding: 0; }
+.related li { margin-bottom: 8px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; margin-top: 32px; }
+.site-footer p { margin: 4px 0; }
+.copy { font-size: 13px; }
+
+@media (max-width: 600px) {
+  .hero h2, .post h2 { font-size: 26px; }
+  .topnav { margin-left: 0; }
+  .compare { font-size: 14px; }
+}
